@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dana Alyahya - Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Theme Toggle Button -->
+  <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light theme">
+    <span class="theme-icon">🌙</span>
+  </button>
+
+  <header>
+    <div class="greeting-container">
+      <h1>Hi, I'm Dana Alyahya</h1>
+      <p class="subtitle">Computer Science Student | Aspiring Game Developer</p>
+      <p id="greeting" class="greeting"></p>
+    </div>
+    <button id="menu-btn" class="menu-btn" aria-label="Toggle menu">☰</button>
+    <nav id="nav-menu">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>Hello! I'm a computer science student passionate about game development and problem solving. I love creating interactive experiences and exploring new technologies to bring ideas to life.</p>
+    <p>My journey in computer science has been driven by curiosity and a desire to build engaging applications that make a difference.</p>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <h2>My Projects</h2>
+    
+    <!-- Search and Filter Controls -->
+    <div class="project-controls">
+      <input type="text" id="search-bar" class="search-bar" placeholder="🔍 Search projects...">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="game">Games</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="ai">AI</button>
+      </div>
+    </div>
+
+    <!-- Projects Container -->
+    <div id="projects-container" class="projects-grid">
+      <!-- Loading State -->
+      <div class="loading-state" id="loading-state">
+        <div class="spinner"></div>
+        <p>Loading projects...</p>
+      </div>
+      
+      <!-- Empty State -->
+      <div class="empty-state" id="empty-state" style="display: none;">
+        <p>No projects found matching your criteria.</p>
+      </div>
+
+      <!-- Project Cards (will be populated by JavaScript) -->
+    </div>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <h2>Skills & Technologies</h2>
+    <div class="skills-container">
+      <div class="skill-card">
+        <h3>Game Development</h3>
+        <p>Unity, C#, 2D/3D Game Design</p>
+      </div>
+      <div class="skill-card">
+        <h3>Web Development</h3>
+        <p>HTML, CSS, JavaScript, Responsive Design</p>
+      </div>
+      <div class="skill-card">
+        <h3>Programming</h3>
+        <p>Python, Java, C++, Problem Solving</p>
+      </div>
+      <div class="skill-card">
+        <h3>Tools & Frameworks</h3>
+        <p>Git, VS Code, Unity Engine</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>Get In Touch</h2>
+    <p>I'd love to hear from you! Whether you have a question or just want to say hi, feel free to send me a message.</p>
+    
+    <form id="contact-form" class="contact-form">
+      <div class="form-group">
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+        <span class="error-message" id="name-error"></span>
+      </div>
+      
+      <div class="form-group">
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+        <span class="error-message" id="email-error"></span>
+      </div>
+      
+      <div class="form-group">
+        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+        <span class="error-message" id="message-error"></span>
+      </div>
+      
+      <button type="submit" class="submit-btn">
+        <span class="btn-text">Send Message</span>
+        <span class="btn-loading" style="display: none;">
+          <span class="spinner-small"></span> Sending...
+        </span>
+      </button>
+    </form>
+
+    <!-- Success Message -->
+    <div id="success-message" class="success-message" style="display: none;">
+      <p>✓ Thank you! Your message has been sent successfully.</p>
+    </div>
+
+    <!-- Error Message -->
+    <div id="error-message" class="error-message-box" style="display: none;">
+      <p>✗ Oops! Something went wrong. Please try again.</p>
+      <button id="retry-btn" class="retry-btn">Retry</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2024 Dana Alyahya. All rights reserved.</p>
+    <p>Built with HTML, CSS, and JavaScript</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

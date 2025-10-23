@@ -1,4 +1,5 @@
 // ===== Project Data =====
+//Added Ai chatbot and Web portfolio to my projects
 const projectsData = [
   {
     id: 1,
@@ -38,7 +39,7 @@ const projectsData = [
     id: 3,
     title: "Portfolio Website",
     category: "web",
-    description: "A responsive personal portfolio website built with HTML, CSS, and JavaScript featuring interactive elements and modern design.",
+    description: "A responsive personal portfolio website built with HTML, CSS, and JavaScript featuring interactive elements and modern designs.",
     image: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=500",
     details: {
       technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
@@ -53,6 +54,22 @@ const projectsData = [
   },
   {
     id: 4,
+    title: "Horse Racing Database",
+    category: "Database",
+    description: " system with a simple user interface that implements some user and Admin features.",
+    image: "https://assets.intersystems.com/dims4/default/24e2cfd/2147483647/strip/true/crop/6400x4800+0+0/resize/1290x968!/quality/90/?url=http%3A%2F%2Finter-systems-brightspot.s3.amazonaws.com%2F30%2F16%2Fdf3b816e4e5bb30ad654bb9ae160%2Fgettyimages-157334670.jpg",
+    details: {
+      technologies: ["SQL", "Java", "JavaScript"],
+      features: [
+        "Admin can manage the tables",
+        "User can search for Information from tables"
+      ],
+      status: "Completed"
+    }
+  },
+  
+  {
+    id: 5,
     title: "AI Chatbot Assistant",
     category: "ai",
     description: "An intelligent chatbot that helps users with common queries using natural language processing and machine learning.",

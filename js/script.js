@@ -59,7 +59,7 @@ const projectsData = [
     description: " system with a simple user interface that implements some user and Admin features.",
     image: "https://assets.intersystems.com/dims4/default/24e2cfd/2147483647/strip/true/crop/6400x4800+0+0/resize/1290x968!/quality/90/?url=http%3A%2F%2Finter-systems-brightspot.s3.amazonaws.com%2F30%2F16%2Fdf3b816e4e5bb30ad654bb9ae160%2Fgettyimages-157334670.jpg",
     details: {
-      technologies: ["SQL", "Java", "JavaScript"],
+      technologies: ["SQL", "Java", "JavaFX"],
       features: [
         "Admin can manage the tables",
         "User can search for Information from tables"

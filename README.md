@@ -171,4 +171,4 @@ This project is created for educational purposes as part of a web development co
 
 **Note**: This is Assignment 2, building upon the foundation created in Assignment 1. All new features have been implemented following modern web development best practices.
 
-Last Updated: October 2024
+Last Updated: October 2025
